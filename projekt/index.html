@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Zgadywanie liczb</title>
+    <link rel="stylesheet" href="projekt1.css">
+</head>
+<body>
+    <h1>Zgadnij liczbę!</h1>
+    <h3>Zgadnij liczbę od 1 do 100</h3>
+    <input id="zgadywanie" type="number" min="1" max="100">
+    <button onclick="sprawdz()">Sprawdź!</button>
+    <button type="reset">Zacznij od nowa!</button>
+    <h4 id="wynik"></h4>
+    <section>
+     
+         
+ 
+
+    <div><p>Wpisane liczby:</p>
+    <div id="historia"></div>
+    </div>
+<div id="obrazek1"></div> 
+
+
+    </section>
+    <script>
+        let wylosowana = Math.floor(Math.random() * 100) + 1;
+        function sprawdz(){
+        let liczba=document.getElementById("zgadywanie").value;
+
+         let p = document.createElement("p");
+    p.innerText = liczba;
+    document.getElementById("historia").appendChild(p);
+
+        if (liczba == wylosowana){
+        document.getElementById("wynik").innerText = "Brawo! Zgadłeś😎";
+        document.getElementById("obrazek1").innerHTML='<img src=obrazki/dobrze.jpg>'
+    } else if (liczba < wylosowana){
+        document.getElementById("wynik").innerText = "Więceeeej!!";
+        document.getElementById("obrazek1").innerHTML='<img src=obrazki/malo.jpg>'
+    } else if (liczba > wylosowana){
+        document.getElementById("wynik").innerText = "Nie tak dużoooo!";
+        document.getElementById("obrazek1").innerHTML="<img src=obrazki/duzo.jpg>"
+
+    } else {
+        document.getElementById("wynik").innerText = "Wpisz liczbę!";
+    }
+}
+    </script>
+</body>
+</html>

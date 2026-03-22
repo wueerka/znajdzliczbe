@@ -1,0 +1,57 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin-top: 50px;
+}
+
+#historia p {
+    margin: 2px;
+}
+
+section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#obrazek1 img {
+    display: block;
+    margin: 0 auto;
+}
+
+
+#historia{
+    width: 40%;
+    height: 350px;
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+    section {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #obrazek1 {
+        margin-left: 0;
+    }
+
+    input, button {
+        width: 80%;
+        font-size: 16px;
+    }
+}
+
+#obrazek1 {
+    display: flex;
+    justify-content: center; 
+    align-items: center;     
+}
+
+body{
+    background-color: rgb(255, 248, 239);
+    
+}
+h1, h2, h3, h4{
+    font-family: 'Courier New', Courier, monospace;
+}
